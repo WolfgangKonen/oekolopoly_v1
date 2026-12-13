@@ -23,5 +23,5 @@ setup(
     description="Oekolopoly",
     author="Me",
     options={'build_exe': {'include_files': files_to_include, 'packages': packages_to_include}},
-    executables=[executable]
+    executables=[executable], requires=['numpy']
 )

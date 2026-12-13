@@ -100,6 +100,15 @@ Werkzeug==2.2.2
 zipp==3.11.0
 ```
 
+# Authors 
+The **oekolopoly_v1** environment was developed by
+
+  - Alexander Albers, TH Köln
+  - Raphael Engelhardt, TH Köln
+  - Ralitsa Raycheva, TH Köln
+  - Wolfgang Konen, TH Köln
+
+
 # Publication
 To reference the paper:
 ```
